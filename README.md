@@ -24,6 +24,10 @@ Extensão para Google Chrome (**Manifest V3**) para consulta rápida de dados **
 - **Detecção de Hide WHOIS (LGPD / GDPR)**: exibe um alerta informativo quando os dados do domínio estão protegidos por privacidade.
 - **Detecção de domínio livre**: informa claramente quando o domínio consultado não possui registro ativo.
 
+<div align="center">
+  <img width="1280" alt="WHOIS CHECK Preview" src="./chrome-store-cover.png" />
+</div>
+
 ---
 
 ## 📂 Estrutura do Projeto
