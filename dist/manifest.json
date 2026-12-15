@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Consulta WHOIS Rápida",
+  "version": "1.0.0",
+  "description": "Identifica o domínio da aba ativa e exibe dados completos de WHOIS com um clique ou através do botão direito do mouse.",
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://rdap.registro.br/*",
+    "https://rdap.verisign.com/*",
+    "https://rdap.org/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Consultar WHOIS"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
