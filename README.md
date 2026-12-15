@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="1200" alt="WHOIS CHECK Cover" src="./cover.png" />
+  <img width="1200" alt="WHOIS CHECK Cover" src="./cover.jpg" />
 </div>
 
 # WHOIS CHECK
