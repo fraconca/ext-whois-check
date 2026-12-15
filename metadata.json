@@ -1,0 +1,8 @@
+{
+  "name": "WHOIS CHECK",
+  "description": "Consulta de Whois de domínios nacionais (.br) e internacionais via RDAP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
