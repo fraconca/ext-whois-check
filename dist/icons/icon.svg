@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="shieldBorder" x1="80" y1="40" x2="432" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="shieldLeft" x1="100" y1="60" x2="256" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="shieldRight" x1="256" y1="60" x2="412" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B21B6"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="globeStroke" x1="140" y1="140" x2="340" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="lensGlass" x1="280" y1="240" x2="375" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="magStroke" x1="265" y1="225" x2="430" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3E8FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Shield -->
+  <path d="M256 36 C256 36 168 88 86 104 C82 105 78 109 78 114 V246 C78 354 154 434 256 476 C358 434 434 354 434 246 V114 C434 109 430 105 426 104 C344 88 256 36 256 36 Z"
+        fill="url(#shieldLeft)" stroke="url(#shieldBorder)" stroke-width="20" stroke-linejoin="round"/>
+
+  <!-- Right Half Shading -->
+  <path d="M256 36 V476 C358 434 434 354 434 246 V114 C434 109 430 105 426 104 C344 88 256 36 256 36 Z"
+        fill="url(#shieldRight)" opacity="0.72"/>
+
+  <!-- Re-stroke border cleanly on top -->
+  <path d="M256 36 C256 36 168 88 86 104 C82 105 78 109 78 114 V246 C78 354 154 434 256 476 C358 434 434 354 434 246 V114 C434 109 430 105 426 104 C344 88 256 36 256 36 Z"
+        fill="none" stroke="url(#shieldBorder)" stroke-width="20" stroke-linejoin="round"/>
+
+  <!-- Globe -->
+  <g stroke="url(#globeStroke)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="236" cy="242" r="88" fill="none"/>
+    <ellipse cx="236" cy="242" rx="40" ry="88" fill="none"/>
+    <line x1="148" y1="242" x2="324" y2="242"/>
+    <path d="M164 196 Q236 214 308 196" fill="none"/>
+    <path d="M164 288 Q236 270 308 288" fill="none"/>
+    <!-- Network nodes -->
+    <circle cx="204" cy="204" r="9" fill="#5B21B6"/>
+    <circle cx="272" cy="204" r="9" fill="#5B21B6"/>
+    <circle cx="204" cy="280" r="9" fill="#5B21B6"/>
+  </g>
+
+  <!-- Magnifying Glass -->
+  <g>
+    <circle cx="326" cy="288" r="56" fill="url(#lensGlass)" stroke="url(#magStroke)" stroke-width="16"/>
+    <line x1="368" y1="330" x2="418" y2="380" stroke="url(#magStroke)" stroke-width="24" stroke-linecap="round"/>
+  </g>
+</svg>
