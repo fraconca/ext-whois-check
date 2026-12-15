@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Consulta WHOIS</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo-box">
+      <div class="logo-icon">🔍</div>
+      <div>
+        <h1 id="app-title">Whois Analytics</h1>
+        <p class="subtitle" id="current-domain">Buscando aba ativa...</p>
+      </div>
+    </div>
+    <div class="badge-registry" id="registry-badge">Buscando...</div>
+  </div>
+
+  <!-- Alerta Hide WHOIS / LGPD -->
+  <div id="alert-restricted" class="alert hidden">
+    <strong>⚠️ Dados Restritos (Hide Whois):</strong> Algumas informações deste domínio estão ocultas conforme diretrizes da LGPD/GDPR.
+  </div>
+
+  <!-- Abas -->
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="tab-whois">WHOIS</button>
+    <button class="tab-btn" data-tab="tab-contact">Contato</button>
+    <button class="tab-btn" data-tab="tab-about">Órgãos</button>
+  </div>
+
+  <div class="content">
+    <!-- Loader -->
+    <div id="loader" class="loader-container">
+      <div class="spinner"></div>
+      <p>Consultando registros oficiais...</p>
+    </div>
+
+    <!-- Mensagem Informativa/Erro -->
+    <div id="info-message" class="info-container hidden">
+      <p id="info-text">Nenhum domínio ativo elegível encontrado.</p>
+    </div>
+
+    <!-- Aba WHOIS -->
+    <div id="tab-whois" class="tab-content">
+      <div class="data-group">
+        <label>Titular / Registrante</label>
+        <div class="value font-medium" id="val-titular">-</div>
+      </div>
+      
+      <div class="row">
+        <div class="col">
+          <label>País</label>
+          <div class="value flex-center" id="val-pais">-</div>
+        </div>
+        <div class="col">
+          <label>Status</label>
+          <div class="value font-bold" id="val-status">-</div>
+        </div>
+      </div>
+
+      <div class="data-group">
+        <label>Servidores DNS</label>
+        <ul class="dns-list" id="val-dns">
+          <li>-</li>
+        </ul>
+      </div>
+
+      <div class="dates-grid">
+        <div class="date-item">
+          <span class="lbl">Criação</span>
+          <span class="val" id="val-date-creation">-</span>
+        </div>
+        <div class="date-item">
+          <span class="lbl">Expiração</span>
+          <span class="val" id="val-date-expiration">-</span>
+        </div>
+        <div class="date-item">
+          <span class="lbl">Última Alteração</span>
+          <span class="val" id="val-date-changed">-</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aba Contato -->
+    <div id="tab-contact" class="tab-content hidden">
+      <div class="contact-card">
+        <div style="background-color: #f3f4f6; padding: 10px; border-radius: 6px;">
+          <h3 style="margin-top:0; font-size: 13px; color: #4b5563;">Responsável pelo Domínio</h3>
+          <div class="data-group" style="margin-bottom: 8px;">
+            <label>Nome</label>
+            <div class="value font-medium" id="contact-name">-</div>
+          </div>
+          <div class="data-group" style="margin-bottom: 12px;">
+            <label>E-mail</label>
+            <div class="value" id="contact-email" style="font-family: monospace; color: #1e3a8a;">-</div>
+          </div>
+          <button id="btn-copy" class="btn-primary">
+            <span>📋 Copiar Nome & E-mail</span>
+          </button>
+        </div>
+      </div>
+      
+      <div style="margin-top: 12px; font-size: 11px; color: #6b7280; text-align: center;">
+        Use estes dados para reportar abusos ou contatar a administração técnica.
+      </div>
+    </div>
+
+    <!-- Aba Órgãos -->
+    <div id="tab-about" class="tab-content hidden">
+      <p style="font-size: 11px; line-height: 1.4; color: #4b5563; margin-bottom: 8px;">
+        Esta extensão mapeia os órgãos e faz requisições diretas a partir da sua aba técnica para evitar proxies e garantir sigilo.
+      </p>
+      
+      <h4 style="font-size:11px; text-transform: uppercase; margin-bottom: 4px; color: #374151;">Serviços Utilizados:</h4>
+      <ul class="org-list">
+        <li><strong>Registro.br (NIC.br):</strong> Consultas de domínios nacionais (.br e especiais).</li>
+        <li><strong>Verisign RDAP:</strong> Consultas diretas para domínios internacionais (.com e .net).</li>
+        <li><strong>RDAP IANA Bootstrap:</strong> Roteamento internacional e consultas de outros TLDs (.org, .cc etc.).</li>
+      </ul>
+
+      <h4 style="font-size:11px; text-transform: uppercase; margin-top: 10px; margin-bottom: 4px; color: #374151;">Garantia de Privacidade:</h4>
+      <p style="font-size: 10px; color: #6b7280;">
+        Nenhum dado é enviado a servidores de terceiros. As requisições de consulta utilizam as APIs de clientes RDAP nativos.
+      </p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
