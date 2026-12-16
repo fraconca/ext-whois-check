@@ -8,7 +8,6 @@
 ![Versão](https://img.shields.io/badge/Versão-1.0.0-09090B?style=for-the-badge&logo=semver&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-5B21B6?style=for-the-badge&logo=javascript&logoColor=white)
 ![Protocolo RDAP](https://img.shields.io/badge/Protocolo-RDAP-4F46E5?style=for-the-badge&logo=icloud&logoColor=white)
-![Privacidade](https://img.shields.io/badge/Execução-100%25%20Local-10B981?style=for-the-badge&logo=shield&logoColor=white)
 
 Extensão para Google Chrome (**Manifest V3**) para consulta rápida de dados **WHOIS / RDAP** de domínios nacionais (`.br`) e internacionais diretamente no navegador.
 
