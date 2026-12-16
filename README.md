@@ -4,6 +4,12 @@
 
 # WHOIS CHECK
 
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Versão](https://img.shields.io/badge/Versão-1.0.0-09090B?style=for-the-badge&logo=semver&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-5B21B6?style=for-the-badge&logo=javascript&logoColor=white)
+![Protocolo RDAP](https://img.shields.io/badge/Protocolo-RDAP-4F46E5?style=for-the-badge&logo=icloud&logoColor=white)
+![Privacidade](https://img.shields.io/badge/Execução-100%25%20Local-10B981?style=for-the-badge&logo=shield&logoColor=white)
+
 Extensão para Google Chrome (**Manifest V3**) para consulta rápida de dados **WHOIS / RDAP** de domínios nacionais (`.br`) e internacionais diretamente no navegador.
 
 ---
@@ -54,3 +60,12 @@ Você pode instalar a extensão usando o arquivo `.zip` ou diretamente pela past
 2. Ative o **Modo do desenvolvedor** no canto superior direito.
 3. Clique em **"Carregar sem compactação"** (*Load unpacked*).
 4. Selecione diretamente a pasta `dist/` deste repositório.
+
+---
+
+## 📬 Contato
+
+
+[![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)
